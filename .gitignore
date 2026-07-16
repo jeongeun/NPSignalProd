@@ -1,0 +1,70 @@
+cat > .gitignore <<'EOF'
+# ROOT / HEP output files
+*.root
+*.root.*
+*.lhe
+*.lhe.gz
+*.hepmc
+*.hepmc.gz
+*.lhef
+*.lhef.gz
+
+# Gridpacks / compressed large files
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+
+# CMS / production outputs
+crab_*/
+results/
+output/
+outputs/
+logs/
+log/
+*.log
+*.out
+*.err
+*.stdout
+*.stderr
+
+# Condor runtime files
+*.sub
+*.jdl
+*.condor
+*.dag.*
+*.nodes.log
+*.rescue*
+condor_*/
+job_*/
+tmp/
+temp/
+
+# Python/cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Credentials / proxies / certificates
+x509up_*
+*.pem
+*.key
+*.crt
+*.p12
+*.proxy
+.env
+
+# Large CMS local areas, if any
+CMSSW_*/
+*.db
+*.sqlite
+EOF
